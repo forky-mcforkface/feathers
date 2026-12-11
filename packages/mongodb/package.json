@@ -57,7 +57,7 @@
     "@feathersjs/feathers": "^5.0.50"
   },
   "peerDependencies": {
-    "mongodb": "^6.19.0"
+    "mongodb": "^7.9.0"
   },
   "devDependencies": {
     "@feathersjs/adapter-tests": "^5.0.50",
