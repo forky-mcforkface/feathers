@@ -67,7 +67,7 @@
     "@feathersjs/socketio-client": "^5.0.50",
     "@types/mocha": "^10.0.10",
     "@types/node": "^26.0.0",
-    "axios": "^1.20.0",
+    "axios": "^1.23.0",
     "mocha": "^12.0.1",
     "shx": "^0.4.0",
     "ts-node": "^10.9.2",
